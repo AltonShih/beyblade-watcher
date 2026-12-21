@@ -32,8 +32,8 @@
     "first_seen": "2026-10-22T10:28:29.702736+00:00"
   },
   "__watcher_meta__": {
-    "consecutive_failures": 1,
-    "last_failure_at": "2026-12-21T00:25:19.969472+00:00",
+    "consecutive_failures": 2,
+    "last_failure_at": "2026-12-21T06:05:23.562389+00:00",
     "last_error": "HTTPSConnectionPool(host='shop.funbox.com.tw', port=443): Read timed out. (read timeout=15)"
   }
 }
